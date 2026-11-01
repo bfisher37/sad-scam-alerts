@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-25",
+  "updated": "2026-11-01",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -1920,6 +1920,62 @@
       ],
       "what_to_do": "Hang up and check your tax status directly at IRS.gov. Report IRS impersonation attempts to the Treasury Inspector General for Tax Administration at tigta.gov.",
       "source_date": "2026-10",
+      "active": true
+    },
+    {
+      "id": "medicare-plastic-card-replacement-scam",
+      "name": "Medicare Plastic Card Replacement Scam",
+      "category": "Medicare",
+      "summary": "Scammers contact Medicare beneficiaries claiming the government is issuing new plastic or chip-enabled cards. They ask victims to confirm personal details, Medicare numbers, or bank information to receive the fake card.",
+      "red_flags": [
+        "Unsolicited phone call or email claiming Medicare needs your personal information",
+        "Request for payment or banking details to issue an updated benefit card",
+        "Claims that Medicare is phasing out paper cards for chip cards"
+      ],
+      "what_to_do": "Hang up and contact Medicare directly at 1-800-MEDICARE or visit Medicare.gov. Report the scam call to ReportFraud.ftc.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "phantom-hacker-tech-support-scam",
+      "name": "Phantom Hacker Tech Support Scam",
+      "category": "Tech Support",
+      "summary": "Fake security pop-ups alert computer users to non-existent malware and instruct them to call support. Fraudsters gain remote access to the victim's device and convince them to transfer bank savings to a fake safe account.",
+      "red_flags": [
+        "Pop-up computer warnings claiming your device is infected or locked",
+        "Directives to allow unknown technicians remote control over your computer",
+        "Urging you to move bank funds to federal reserve accounts for safety"
+      ],
+      "what_to_do": "Restart your device and never call phone numbers shown on pop-up security warnings. Report tech support scams to the FBI Internet Crime Complaint Center at ic3.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "pig-butchering-romance-investment-scam",
+      "name": "Pig Butchering Romance Investment Scam",
+      "category": "Romance",
+      "summary": "Scammers start contact through wrong-number text messages or online dating services to build trust over time. Once a friendship or romance develops, they persuade the victim to invest retirement funds into fraudulent crypto platforms.",
+      "red_flags": [
+        "Unsolicited text message from a friendly stranger claiming a wrong number",
+        "Fast escalation of online intimacy combined with persistent financial advice",
+        "Promises of guaranteed high returns on unfamiliar investment platforms"
+      ],
+      "what_to_do": "Refuse to transfer money or make investments recommended by individuals met online. Report romance and investment scams to ic3.gov and ReportFraud.ftc.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "fake-courier-gold-bar-government-scam",
+      "name": "Government Impersonation Gold Courier Scam",
+      "category": "Government",
+      "summary": "Scammers impersonate government agents claiming a victim's assets are under threat from identity theft. They direct the senior to purchase gold bullion or withdraw cash and hand it to a courier dispatched to their home.",
+      "red_flags": [
+        "Claims by alleged law enforcement that bank accounts are compromised",
+        "Instructions to convert life savings into gold bars or physical cash",
+        "Arranging a home visit by a courier to collect physical funds or gold"
+      ],
+      "what_to_do": "Hang up immediately because real government officials never send couriers to collect cash or gold. Contact local law enforcement and report the incident to ic3.gov.",
+      "source_date": "2026-11",
       "active": true
     }
   ]
