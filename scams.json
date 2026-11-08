@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-01",
+  "updated": "2026-11-08",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -1975,6 +1975,62 @@
         "Arranging a home visit by a courier to collect physical funds or gold"
       ],
       "what_to_do": "Hang up immediately because real government officials never send couriers to collect cash or gold. Contact local law enforcement and report the incident to ic3.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "fake-tech-support-popup-scam",
+      "name": "Fake Computer Security Warning Scam",
+      "category": "Tech Support",
+      "summary": "Pop-up messages or phone calls alert victims that their computer has a severe security breach or malware infection. Scammers request remote access to the computer and charge fees for unnecessary fixes.",
+      "red_flags": [
+        "Unsolicited pop-up warnings claiming computer infection",
+        "Demands to grant remote control of your computer",
+        "Requests for payment via bank transfer or gift cards"
+      ],
+      "what_to_do": "Restart your computer and avoid calling any phone numbers displayed on warning screens. Report tech support scams to the Federal Trade Commission at reportfraud.ftc.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "social-media-romance-investment-scam",
+      "name": "Social Media Romance Investment Scam",
+      "category": "Romance",
+      "summary": "Scammers build online romantic relationships over several weeks before persuading victims to deposit money into fake investment platforms. Victims are convinced to make increasingly large financial transfers before the scammer disappears.",
+      "red_flags": [
+        "Rapid expressions of affection from someone met online",
+        "Excuses for not meeting in person or doing video calls",
+        "Pressure to invest money into specialized cryptocurrency sites"
+      ],
+      "what_to_do": "Cease all contact with the individual and do not send money to unverified platforms. File a fraud report at reportfraud.ftc.gov and with the FBI at ic3.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "publisher-sweepstakes-prize-winner-scam",
+      "name": "Publisher Sweepstakes Prize Winner Scam",
+      "category": "Lottery",
+      "summary": "Victims receive calls or mail stating they have won a major lottery or sweepstakes jackpot. Scammers instruct them to pay taxes or processing fees upfront before the prize money can be released.",
+      "red_flags": [
+        "Requirement to pay money upfront to claim a prize",
+        "Notification of winning a contest you never entered",
+        "Requests for payment by wire transfer, cashier check, or gift card"
+      ],
+      "what_to_do": "Never pay money to claim a prize or sweepstakes award. Report sweepstakes fraud to the Federal Trade Commission at reportfraud.ftc.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "bank-security-fraud-transfer-scam",
+      "name": "Bank Security Fraud Transfer Scam",
+      "category": "Other",
+      "summary": "Imposters posing as bank fraud representatives call victims to report suspicious activity on their accounts. They urge victims to move their savings into a safe account or cryptocurrency kiosk to prevent theft.",
+      "red_flags": [
+        "Caller demanding you move funds to secure your account",
+        "Instructions to deposit cash into cryptocurrency ATMs",
+        "Directives not to mention the transfer to bank tellers"
+      ],
+      "what_to_do": "Hang up and call the telephone number listed on your debit or credit card. Notify your bank's fraud department immediately and submit a complaint at ic3.gov.",
       "source_date": "2026-11",
       "active": true
     }
