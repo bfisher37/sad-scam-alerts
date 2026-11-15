@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-08",
+  "updated": "2026-11-15",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2031,6 +2031,62 @@
         "Directives not to mention the transfer to bank tellers"
       ],
       "what_to_do": "Hang up and call the telephone number listed on your debit or credit card. Notify your bank's fraud department immediately and submit a complaint at ic3.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "medicare-card-replacement-enrollment-scam",
+      "name": "Medicare Card Replacement Enrollment Scam",
+      "category": "Medicare",
+      "summary": "Callers pretend to be official Medicare representatives offering upgraded chip cards or lower plan rates during enrollment periods. They ask for personal information and Medicare numbers, which can lead to identity theft or fraudulent medical billing.",
+      "red_flags": [
+        "Unsolicited phone calls or texts claiming to be from official Medicare representatives",
+        "Claims that your Medicare card must be replaced with a new plastic or chip card",
+        "Threats of benefits cancellation if personal details are not verified immediately"
+      ],
+      "what_to_do": "Hang up and contact Medicare directly at 1-800-633-4227 to check your account status. Report imposter contacts to the Senior Medicare Patrol at smpresource.org.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "crypto-romance-pig-butchering-scam",
+      "name": "Crypto Romance Pig Butchering Scam",
+      "category": "Romance",
+      "summary": "Scammers build romantic relationships with retirees online over several weeks before introducing cryptocurrency investment opportunities. They guide victims to deposit funds into fake trading platforms, preventing withdrawals.",
+      "red_flags": [
+        "An online contact who quickly declares affection but refuses to meet in person or video call",
+        "Early pitch of high-return cryptocurrency or investment platforms",
+        "Requests to transfer money to unfamiliar investment websites or mobile apps"
+      ],
+      "what_to_do": "Stop all communication with the person and do not send any additional funds. File a report with the FTC at ReportFraud.ftc.gov and inform your bank's fraud department.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "fake-irs-tax-debt-scam",
+      "name": "Fake IRS Tax Debt Scam",
+      "category": "IRS",
+      "summary": "Fraudsters impersonate tax officials by phone or email, claiming the senior owes back taxes or federal penalties. They demand immediate payment via non-standard methods to clear the debt.",
+      "red_flags": [
+        "Demands for immediate payment using prepaid debit cards, wire transfers, or crypto",
+        "Threats of immediate arrest by local police or federal law enforcement",
+        "Unsolicited initial tax notifications delivered via phone calls, emails, or texts"
+      ],
+      "what_to_do": "Hang up and check your official tax record online at IRS.gov or call the IRS directly at 800-829-1040. Report IRS impersonators to the Treasury Inspector General for Tax Administration at tigta.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "publishers-clearing-house-prize-scam",
+      "name": "Publishers Clearing House Prize Scam",
+      "category": "Lottery",
+      "summary": "Impostors notify seniors by phone or mail that they have won a large sweepstakes or lottery prize. They instruct the victim to pay upfront fees, taxes, or processing charges before claiming the cash.",
+      "red_flags": [
+        "Requirement to pay upfront fees or taxes before receiving prize money",
+        "Notification of winning a lottery or sweepstakes you never entered",
+        "Requests to make payments via wire transfer, cashier's check, or gift cards"
+      ],
+      "what_to_do": "Never pay money to claim a prize, as legitimate sweepstakes do not require upfront payments. Report the scam to the FTC at ReportFraud.ftc.gov and to the U.S. Postal Inspection Service.",
       "source_date": "2026-11",
       "active": true
     }
