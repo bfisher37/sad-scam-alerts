@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-11-22",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2087,6 +2087,62 @@
         "Requests to make payments via wire transfer, cashier's check, or gift cards"
       ],
       "what_to_do": "Never pay money to claim a prize, as legitimate sweepstakes do not require upfront payments. Report the scam to the FTC at ReportFraud.ftc.gov and to the U.S. Postal Inspection Service.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "social-security-account-lock-scam",
+      "name": "Social Security Account Lock Scam",
+      "category": "Social Security",
+      "summary": "Impostors contact retirees via phone or text messages claiming their Social Security number has been suspended due to suspected criminal activity. They demand personal verification or payment of a reinstatement fee to unblock monthly benefit payments.",
+      "red_flags": [
+        "Calls or text messages threatening legal action or benefit cancellation",
+        "Requests to confirm your full Social Security number or bank account information over the phone",
+        "Demands to pay fines or fees using gift cards or prepaid debit cards"
+      ],
+      "what_to_do": "Do not respond to the communication because the Social Security Administration never threatens to suspend benefits or demands immediate payment. Verify your account status directly at ssa.gov or call 1-800-772-1213.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "medicare-free-medical-equipment-scam",
+      "name": "Medicare Free Medical Equipment Scam",
+      "category": "Medicare",
+      "summary": "Telemarketers call Medicare beneficiaries offering free back braces, genetic testing kits, or medical supplies covered by Medicare. They obtain the beneficiary's Medicare number to file fraudulent claims, which can exhaust legitimate benefits.",
+      "red_flags": [
+        "Unsolicited calls offering free medical products or genetic testing services",
+        "Requests for your Medicare number or personal health details",
+        "Claims that equipment will be provided without requiring a doctor's order"
+      ],
+      "what_to_do": "Never share your Medicare card number with unsolicited callers and review your Medicare Summary Notice for unrecognized charges. Report suspected Medicare fraud to 1-800-MEDICARE or the Senior Medicare Patrol.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "crypto-pig-butchering-romance-scam",
+      "name": "Crypto Pig Butchering Romance Scam",
+      "category": "Romance",
+      "summary": "Con artists build online romantic relationships or friendships with retirees over several months via social media or dating sites. Once trust is established, they convince the senior to invest their life savings in fraudulent cryptocurrency trading platforms.",
+      "red_flags": [
+        "An online contact who quickly declares strong affection or friendship",
+        "Excuses for why they cannot meet in person or join video calls",
+        "Encouragement to invest in unfamiliar cryptocurrency applications promising high returns"
+      ],
+      "what_to_do": "Cease all communication immediately and never send funds or grant financial access to anyone met exclusively online. Report romance investment scams to the FBI at ic3.gov and the FTC.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "irs-tax-fraud-impersonation-scam",
+      "name": "IRS Tax Fraud Impersonation Scam",
+      "category": "IRS",
+      "summary": "Scammers pose as IRS officials, threatening retirees with immediate arrest, lawsuits, or asset seizure over alleged unpaid taxes. They demand urgent settlement of the fake debt through specific payment methods.",
+      "red_flags": [
+        "Hostile phone calls threatening police involvement or court action",
+        "Demands for immediate payment without prior written notices by mail",
+        "Insistence on non-traceable payment methods like wire transfers or gift cards"
+      ],
+      "what_to_do": "Hang up right away, as the IRS always initiates billing contact through official mail. Report IRS impersonation attempts to the Treasury Inspector General for Tax Administration at tigta.gov.",
       "source_date": "2026-11",
       "active": true
     }
