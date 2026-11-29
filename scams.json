@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2143,6 +2143,34 @@
         "Insistence on non-traceable payment methods like wire transfers or gift cards"
       ],
       "what_to_do": "Hang up right away, as the IRS always initiates billing contact through official mail. Report IRS impersonation attempts to the Treasury Inspector General for Tax Administration at tigta.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "medicare-flex-card-scam",
+      "name": "Medicare Flex Card Scam",
+      "category": "Medicare",
+      "summary": "Impostors pose as Medicare representatives or private health plans offering pre-loaded flex cards with thousands of dollars in medical benefits. They trick beneficiaries into providing personal Medicare numbers and financial details under the guise of card issuance.",
+      "red_flags": [
+        "Promising a free pre-loaded debit card worth thousands of dollars for healthcare expenses",
+        "Requesting your Medicare ID number or Social Security number over the phone",
+        "Claiming your current Medicare plan will be cancelled if you do not respond immediately"
+      ],
+      "what_to_do": "Hang up immediately and never share your Medicare details with unsolicited callers. Report the call to Medicare at 1-800-MEDICARE and to the FTC at ReportFraud.ftc.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "government-impostor-gold-courier-scam",
+      "name": "Government Impostor Gold Courier Scam",
+      "category": "Government",
+      "summary": "Impostors posing as federal agents or bank investigators tell seniors that their financial accounts are target of identity theft. They instruct victims to purchase physical gold or cash and hand it over to a government courier for safe keeping.",
+      "red_flags": [
+        "Callers claiming to be federal agents instructing you to liquidate your bank accounts",
+        "Instructions to buy physical gold bars, cash bundles, or gift cards to protect assets",
+        "Arranging an in-person courier or driver to collect valuables from your home"
+      ],
+      "what_to_do": "Refuse to convert funds or give cash to couriers, and hang up immediately. Contact your local police department and report the incident to the FTC at ReportFraud.ftc.gov.",
       "source_date": "2026-11",
       "active": true
     }
