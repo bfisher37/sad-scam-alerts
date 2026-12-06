@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2172,6 +2172,34 @@
       ],
       "what_to_do": "Refuse to convert funds or give cash to couriers, and hang up immediately. Contact your local police department and report the incident to the FTC at ReportFraud.ftc.gov.",
       "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "irs-back-taxes-lawsuit-scam",
+      "name": "IRS Overdue Tax Lawsuit Scam",
+      "category": "IRS",
+      "summary": "Fraudsters contact seniors posing as IRS agents claiming unpaid back taxes must be settled immediately to prevent arrest or legal prosecution. They demand instant payment through non-traditional financial channels.",
+      "red_flags": [
+        "Phone call demanding immediate tax payment without prior postal notices",
+        "Refusal to let you verify the tax debt or contact an independent advisor",
+        "Requests for payment via prepaid debit cards, wire transfers, or gift cards"
+      ],
+      "what_to_do": "Hang up immediately because IRS initial contact is always conducted through physical mail. Report impersonation attempts to the Treasury Inspector General for Tax Administration at tigta.gov.",
+      "source_date": "2026-12",
+      "active": true
+    },
+    {
+      "id": "jury-duty-warrant-government-scam",
+      "name": "Jury Duty Arrest Warrant Scam",
+      "category": "Government",
+      "summary": "Callers pretend to be local sheriff officers or court officials claiming you missed jury duty and face an active arrest warrant. They tell victims they can clear the warrant immediately by paying a court fine over the phone.",
+      "red_flags": [
+        "Caller claiming to be law enforcement demanding an instant fine payment for missed jury duty",
+        "Threats of immediate arrest if you end the phone call",
+        "Requests for payment using peer-to-peer payment apps, cryptocurrency, or gift cards"
+      ],
+      "what_to_do": "Hang up and contact your local court clerk or sheriff's department directly using an official directory number. Report the scam call to local police and the FTC at ReportFraud.ftc.gov.",
+      "source_date": "2026-12",
       "active": true
     }
   ]
