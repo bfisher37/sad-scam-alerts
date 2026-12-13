@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2200,6 +2200,62 @@
       ],
       "what_to_do": "Hang up and contact your local court clerk or sheriff's department directly using an official directory number. Report the scam call to local police and the FTC at ReportFraud.ftc.gov.",
       "source_date": "2026-12",
+      "active": true
+    },
+    {
+      "id": "social-security-suspension-phone-scam",
+      "name": "Social Security Account Suspension Scam",
+      "category": "Social Security",
+      "summary": "Callers pretend to be Social Security Administration officials claiming the recipient's number has been suspended due to fraudulent activity. They instruct victims to transfer funds to official-sounding government accounts to protect their savings.",
+      "red_flags": [
+        "Automated or live calls claiming your Social Security Number has been frozen or suspended",
+        "Demands to buy gift cards or move money to temporary government safety accounts",
+        "Threats of immediate arrest or legal action by law enforcement"
+      ],
+      "what_to_do": "Hang up immediately because the Social Security Administration never threatens benefit suspensions or demands payment over the phone. Report the incident online to the SSA Office of the Inspector General at oig.ssa.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "remote-access-tech-support-scam",
+      "name": "Remote Access Tech Support Scam",
+      "category": "Tech Support",
+      "summary": "Pop-up alerts on computers falsely warn users of severe malware infections and instruct them to call a toll-free number. The fraudulent support agents gain remote desktop control, then charge large fees or steal online banking details.",
+      "red_flags": [
+        "Pop-up warnings that lock the browser screen with phone numbers to call",
+        "Unsolicited claims that your computer has a critical virus or security vulnerability",
+        "Requests to download remote desktop sharing software like AnyDesk or TeamViewer"
+      ],
+      "what_to_do": "Restart your computer or close the browser without dialing the provided phone number. Report tech support fraud to the FTC at ReportFraud.ftc.gov.",
+      "source_date": "2026-10",
+      "active": true
+    },
+    {
+      "id": "pig-butchering-crypto-investment-scam",
+      "name": "Pig Butchering Crypto Investment Scam",
+      "category": "Romance",
+      "summary": "Fraudsters build trust with retirees over online messaging platforms before pitching high-return cryptocurrency opportunities. Once victims transfer funds into fake trading platforms, scammers block withdrawals and demand fake tax payments to release funds.",
+      "red_flags": [
+        "Unsolicited social media or text messages evolving into romantic or close relationships",
+        "Prompts to invest on unfamiliar online cryptocurrency or forex trading platforms",
+        "Demands for additional fees or taxes when attempting to withdraw earnings"
+      ],
+      "what_to_do": "Refuse to send money to unverified online acquaintances or unaccredited investment sites. File a complaint with the FBI Internet Crime Complaint Center at ic3.gov.",
+      "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "fake-court-jury-duty-warrant-scam",
+      "name": "Fake Court Jury Duty Warrant Scam",
+      "category": "Government",
+      "summary": "Imposters posing as local law enforcement officers tell seniors they missed jury duty and face an active warrant for arrest. The scammer promises to clear the warrant if a fine is paid immediately using digital payment tools.",
+      "red_flags": [
+        "Phone calls from callers claiming to be local court clerks or sheriff deputies",
+        "Threats of immediate arrest or jail time for missing jury duty",
+        "Instructions to pay fines over the phone using gift cards, money transfer, or payment apps"
+      ],
+      "what_to_do": "Hang up and contact your local county clerk's office directly using a trusted public phone directory. Report imposter schemes to your state attorney general and ReportFraud.ftc.gov.",
+      "source_date": "2026-11",
       "active": true
     }
   ]
