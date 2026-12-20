@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2256,6 +2256,48 @@
       ],
       "what_to_do": "Hang up and contact your local county clerk's office directly using a trusted public phone directory. Report imposter schemes to your state attorney general and ReportFraud.ftc.gov.",
       "source_date": "2026-11",
+      "active": true
+    },
+    {
+      "id": "fake-medicare-chip-card-scam",
+      "name": "Fake Medicare Chip Card Scam",
+      "category": "Medicare",
+      "summary": "Impostors contact Medicare beneficiaries by phone or email claiming that Medicare is issuing new plastic cards with embedded microchips. Victims are asked to verify their Medicare identification number and personal bank details to avoid benefit disruption.",
+      "red_flags": [
+        "Unsolicited calls or messages claiming paper Medicare cards are being phased out",
+        "Demands to confirm your Medicare number or financial details over the phone",
+        "Requests for a fee to issue or expedite delivery of a new card"
+      ],
+      "what_to_do": "Never share personal details over the phone, as Medicare does not issue plastic chip cards or call beneficiaries uninvited. Report suspected Medicare scams to 1-800-MEDICARE or your local Senior Medicare Patrol.",
+      "source_date": "2026-12",
+      "active": true
+    },
+    {
+      "id": "social-security-account-imposter-scam",
+      "name": "Social Security Account Imposter Scam",
+      "category": "Social Security",
+      "summary": "Scammers impersonate Social Security Administration officials via automated calls or text messages claiming your benefits have been suspended due to suspected identity theft. They pressure retirees to verify sensitive personal information or transfer funds to protect their accounts.",
+      "red_flags": [
+        "Calls or text messages claiming your Social Security number has been suspended",
+        "Threats of immediate legal action, arrest, or benefit termination",
+        "Demands to transfer money into safe accounts or purchase prepaid cards"
+      ],
+      "what_to_do": "Hang up immediately without pressing any numbers or replying to texts. Verify your account status by logging into your official online Social Security account or reporting imposter attempts at oig.ssa.gov.",
+      "source_date": "2026-12",
+      "active": true
+    },
+    {
+      "id": "irs-tax-penalty-phone-scam",
+      "name": "IRS Tax Penalty Phone Scam",
+      "category": "IRS",
+      "summary": "Impostors pose as IRS agents claiming that a retiree owes unpaid taxes or audit penalties. The caller threatens immediate arrest, legal action, or asset seizure unless the victim makes an instant payment.",
+      "red_flags": [
+        "Phone calls demanding immediate payment for overdue taxes",
+        "Threats of law enforcement arrest, license suspension, or deportation",
+        "Insistence on specific payment methods such as gift cards or cryptocurrency"
+      ],
+      "what_to_do": "Hang up immediately, as the IRS contacts taxpayers by official mail before calling and never demands payment by gift card. Report the call to the Treasury Inspector General for Tax Administration at tigta.gov.",
+      "source_date": "2026-12",
       "active": true
     }
   ]
