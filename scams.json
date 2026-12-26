@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-26",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2297,6 +2297,20 @@
         "Insistence on specific payment methods such as gift cards or cryptocurrency"
       ],
       "what_to_do": "Hang up immediately, as the IRS contacts taxpayers by official mail before calling and never demands payment by gift card. Report the call to the Treasury Inspector General for Tax Administration at tigta.gov.",
+      "source_date": "2026-12",
+      "active": true
+    },
+    {
+      "id": "unclaimed-federal-relief-grant-scam",
+      "name": "Unclaimed Federal Relief Grant Scam",
+      "category": "Government",
+      "summary": "Fraudulent text messages inform retirees that unclaimed government relief funds or grants are waiting in their name. Victims are directed to fake portals designed to steal personal identity details and checking account information.",
+      "red_flags": [
+        "Text messages claiming you have unclaimed government grant money available",
+        "Links directing you to non-governmental websites to verify personal details",
+        "Requests for upfront processing fees or full bank account numbers"
+      ],
+      "what_to_do": "Delete the text message without clicking any links or providing personal information. Report text scams to the Federal Trade Commission at ReportFraud.ftc.gov.",
       "source_date": "2026-12",
       "active": true
     }
