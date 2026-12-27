@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "scams": [
     {
       "id": "irs-payment-demand",
@@ -2311,6 +2311,34 @@
         "Requests for upfront processing fees or full bank account numbers"
       ],
       "what_to_do": "Delete the text message without clicking any links or providing personal information. Report text scams to the Federal Trade Commission at ReportFraud.ftc.gov.",
+      "source_date": "2026-12",
+      "active": true
+    },
+    {
+      "id": "law-enforcement-impersonation-scam",
+      "name": "Law Enforcement Impersonation Scam",
+      "category": "Government",
+      "summary": "Callers pose as officers from federal law enforcement agencies such as the FBI or DEA, claiming the victim is under investigation for severe financial crimes. They direct the victim to convert cash into cryptocurrency or gold to safeguard their assets.",
+      "red_flags": [
+        "Callers alleging an active arrest warrant or federal investigation against you",
+        "Directives to withdraw bank funds and deposit cash into Bitcoin ATMs or gold shipments",
+        "Instructions to keep the conversation confidential from bank staff and family"
+      ],
+      "what_to_do": "Disconnect the call immediately and contact your local police department using an official directory number. Submit a complaint to the FBI Internet Crime Complaint Center at ic3.gov.",
+      "source_date": "2026-12",
+      "active": true
+    },
+    {
+      "id": "fake-sweepstakes-prize-scam",
+      "name": "Fake Sweepstakes Prize Scam",
+      "category": "Lottery",
+      "summary": "Seniors receive mail, calls, or emails stating they have won a major sweepstakes or lottery payout. To collect the winnings, victims are told they must pay advance processing fees or taxes.",
+      "red_flags": [
+        "Notices claiming you won a lottery or sweepstakes you never entered",
+        "Upfront requests for tax payments or processing fees to release winnings",
+        "Payment requests via prepaid gift cards, cashier checks, or wire transfers"
+      ],
+      "what_to_do": "Never pay money upfront to claim a prize or sweepstakes payout. Report fake lottery and sweepstakes operations to the FTC at reportfraud.ftc.gov.",
       "source_date": "2026-12",
       "active": true
     }
